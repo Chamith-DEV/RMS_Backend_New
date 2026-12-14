@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="RMS.API/RMS.API.csproj" />
+  <Project Path="RMS.Application/RMS.Application.csproj" />
+  <Project Path="RMS.Domain/RMS.Domain.csproj" />
+  <Project Path="RMS.Infrastructure/RMS.Infrastructure.csproj" />
+  <Project Path="RMS.Tests/RMS.Tests.csproj" />
+</Solution>

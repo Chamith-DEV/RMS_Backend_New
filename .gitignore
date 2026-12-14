@@ -1,0 +1,48 @@
+## Visual Studio & User-specific files
+.vs/
+*.user
+*.userosscache
+*.sln.docstates
+*.suo
+
+## Build & Output Directories
+bin/
+obj/
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+build/
+
+## NuGet Packages
+*.nupkg
+**/packages/*
+!**/packages/build/
+
+## Local Settings & Secrets
+appsettings.Development.json
+appsettings.Local.json
+*.secrets.json
+
+## IDE & Editor Specific
+.vscode/
+*.swp
+*~
+
+## OS Generated Files
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+[Dd]s_[Ss]tore
+.idea/
+
+## Keys and certificates (safety net: QZ signing files belong outside the repository)
+*.pem
+*.key
+*.pfx
+digital-certificate.txt
+
+# Local and generated files
+Claude Design projects.zip
+Claude outputs/
+deploy/out/

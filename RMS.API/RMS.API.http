@@ -1,0 +1,6 @@
+@RMS.API_HostAddress = http://localhost:5277
+
+GET {{RMS.API_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

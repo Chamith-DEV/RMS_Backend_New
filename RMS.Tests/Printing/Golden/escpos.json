@@ -1,0 +1,1016 @@
+[
+ {
+  "name": "kot dine-in Thermal80mm",
+  "kind": "kot",
+  "format": "Thermal80mm",
+  "restaurantName": "Café Lanka",
+  "isReprint": false,
+  "input": {
+   "kotid": 41,
+   "dailyKOTNumber": 7,
+   "dailyOrderNumber": 23,
+   "station": "Kitchen",
+   "orderType": "DineIn",
+   "tableNumber": "T4",
+   "sentAt": "2026-12-10T08:35:00Z",
+   "status": "New",
+   "items": [
+    {
+     "menuItemName": "Chicken Kottu",
+     "quantity": 2,
+     "modifiers": [
+      "Extra cheese",
+      "No ice and no straw",
+      "No onion please and also a very long modifier name that wraps"
+     ],
+     "specialInstructions": "Less spicy – guest is “allergic” to chilli’s seeds ",
+     "isVoided": false
+    },
+    {
+     "menuItemName": "Crème brûlée කො",
+     "quantity": 1,
+     "modifiers": [],
+     "specialInstructions": null,
+     "isVoided": true
+    },
+    {
+     "menuItemName": "A dish with a name far too long to fit on the narrow paper roll at all",
+     "quantity": 11,
+     "modifiers": [],
+     "specialInstructions": "line one\nline two",
+     "isVoided": false
+    }
+   ]
+  },
+  "expected": "G0AbYQEbRQEdIRFDYWZlIExhbmthCh0hAEtJVENIRU4gVElDS0VUChtFAC0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLQobRQEdIRFLT1QgTm86ICMwMDcKT3JkZXIgTm86ICMwMDIzCh0hABtFAD09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PQobRQFTVEFUSU9OOiBLSVRDSEVOChtFAD09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PQobYQBPcmRlciBUeXBlICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIERJTkUtSU4KVGFibGUgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIFQ0ClNlbnQgVGltZSAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAxNDowNQotLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0KG0UBMS4gQ2hpY2tlbiBLb3R0dQogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgeDIKICAgICsgRXh0cmEgY2hlZXNlCiAgICArIE5vIGljZSBhbmQgbm8gc3RyYXcKICAgICsgTm8gb25pb24gcGxlYXNlIGFuZCBhbHNvIGEgdmVyeSBsb25nCiAgICBtb2RpZmllciBuYW1lIHRoYXQgd3JhcHMKICAgIE5PVEU6CiAgICBMZXNzIHNwaWN5IC0gZ3Vlc3QgaXMgImFsbGVyZ2ljIiB0byBjaGlsbGkncwogICAgc2VlZHMgCgpWT0lEIDIuIENyZW1lIGJydWxlZSA/Pz8KICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIHgxCiAgICAqKiBWT0lERUQgKioKCjMuIEEgZGlzaCB3aXRoIGEgbmFtZSBmYXIgdG9vIGxvbmcgdG8gZml0IG9uIHRoZSBuYXJyb3cgcGFwZXIgcm9sbCBhdCBhbGwKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgeDExCiAgICBOT1RFOgogICAgbGluZSBvbmUgbGluZSB0d28KChtFAC0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLQobYQFLT1QgIzAwNyB8IE9SREVSICMwMDIzClNUQVRJT046IEtJVENIRU4KCgoKHVYA"
+ },
+ {
+  "name": "cancel dine-in Thermal80mm",
+  "kind": "cancel",
+  "format": "Thermal80mm",
+  "restaurantName": "Café Lanka",
+  "input": {
+   "kotid": 41,
+   "dailyKOTNumber": 7,
+   "dailyOrderNumber": 23,
+   "station": "Kitchen",
+   "orderType": "DineIn",
+   "tableNumber": "T4",
+   "sentAt": "2026-12-10T08:35:00Z",
+   "status": "New",
+   "items": [
+    {
+     "menuItemName": "Chicken Kottu",
+     "quantity": 2,
+     "modifiers": [
+      "Extra cheese",
+      "No ice and no straw",
+      "No onion please and also a very long modifier name that wraps"
+     ],
+     "specialInstructions": "Less spicy – guest is “allergic” to chilli’s seeds ",
+     "isVoided": false
+    },
+    {
+     "menuItemName": "Crème brûlée කො",
+     "quantity": 1,
+     "modifiers": [],
+     "specialInstructions": null,
+     "isVoided": true
+    },
+    {
+     "menuItemName": "A dish with a name far too long to fit on the narrow paper roll at all",
+     "quantity": 11,
+     "modifiers": [],
+     "specialInstructions": "line one\nline two",
+     "isVoided": false
+    }
+   ]
+  },
+  "expected": "G0AbYQEbRQFDYWZlIExhbmthCioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKgodIRFDQU5DRUxMRUQKHSEARE8gTk9UIFBSRVBBUkUKKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqCh0hEUtPVCBObzogIzAwNwpPcmRlciBObzogIzAwMjMKHSEAG0UAG2EAU3RhdGlvbiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICBLSVRDSEVOCk9yZGVyIFR5cGUgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgRElORS1JTgpUYWJsZSAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgVDQKU2VudCBUaW1lICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIDE0OjA1Ci0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLQpDaGlja2VuIEtvdHR1ICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgeDIKQ3JlbWUgYnJ1bGVlID8/PyAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIHgxCkEgZGlzaCB3aXRoIGEgbmFtZSBmYXIgdG9vIGxvbmcgdG8gZml0IG9uIHRoIHgxMQotLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0KG2EBG0UBQ0FOQ0VMTEVEIEtPVCAjMDA3ChtFAAoKCh1WAA=="
+ },
+ {
+  "name": "kot takeaway reprint Thermal80mm",
+  "kind": "kot",
+  "format": "Thermal80mm",
+  "restaurantName": "",
+  "isReprint": true,
+  "input": {
+   "kotid": 41,
+   "dailyKOTNumber": 7,
+   "dailyOrderNumber": 23,
+   "station": "Bar",
+   "orderType": "Takeaway",
+   "tableNumber": null,
+   "sentAt": "2026-12-09T18:35:00Z",
+   "status": "New",
+   "items": [
+    {
+     "menuItemName": "Lime Juice",
+     "quantity": 3,
+     "modifiers": [],
+     "specialInstructions": "",
+     "isVoided": false
+    }
+   ]
+  },
+  "expected": "G0AbYQEbRQEdIRFSRVNUQVVSQU5UCh0hAEtJVENIRU4gVElDS0VUCioqIFJFUFJJTlQgKioKG0UALS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tChtFAR0hEUtPVCBObzogIzAwNwpPcmRlciBObzogIzAwMjMKHSEAG0UAPT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09ChtFAVNUQVRJT046IEJBUgobRQA9PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT0KG2EAT3JkZXIgVHlwZSAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIFRBS0VBV0FZClNlbnQgVGltZSAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAwMDowNQotLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0KG0UBMS4gTGltZSBKdWljZQogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgeDMKChtFAC0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLQobYQFLT1QgIzAwNyB8IE9SREVSICMwMDIzClNUQVRJT046IEJBUgoKCgodVgA="
+ },
+ {
+  "name": "cancel takeaway reprint Thermal80mm",
+  "kind": "cancel",
+  "format": "Thermal80mm",
+  "restaurantName": "",
+  "input": {
+   "kotid": 41,
+   "dailyKOTNumber": 7,
+   "dailyOrderNumber": 23,
+   "station": "Bar",
+   "orderType": "Takeaway",
+   "tableNumber": null,
+   "sentAt": "2026-12-09T18:35:00Z",
+   "status": "New",
+   "items": [
+    {
+     "menuItemName": "Lime Juice",
+     "quantity": 3,
+     "modifiers": [],
+     "specialInstructions": "",
+     "isVoided": false
+    }
+   ]
+  },
+  "expected": "G0AbYQEbRQFSRVNUQVVSQU5UCioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKgodIRFDQU5DRUxMRUQKHSEARE8gTk9UIFBSRVBBUkUKKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqCh0hEUtPVCBObzogIzAwNwpPcmRlciBObzogIzAwMjMKHSEAG0UAG2EAU3RhdGlvbiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgQkFSCk9yZGVyIFR5cGUgICAgICAgICAgICAgICAgICAgICAgICAgICAgICBUQUtFQVdBWQpTZW50IFRpbWUgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgMDA6MDUKLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tCkxpbWUgSnVpY2UgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICB4MwotLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0KG2EBG0UBQ0FOQ0VMTEVEIEtPVCAjMDA3ChtFAAoKCh1WAA=="
+ },
+ {
+  "name": "receipt full Thermal80mm",
+  "kind": "receipt",
+  "format": "Thermal80mm",
+  "input": {
+   "invoiceNumber": "INV-2026-000123",
+   "dailyOrderNumber": 23,
+   "restaurantName": "Café Lanka",
+   "issuedAt": "2026-12-10T09:05:00Z",
+   "orderType": "DineIn",
+   "tableNumber": "T4",
+   "paymentMethod": "Cash",
+   "lineItems": [
+    {
+     "menuItemName": "Chicken Kottu",
+     "quantity": 2,
+     "unitPrice": 1250,
+     "lineTotal": 2700,
+     "isVoided": false,
+     "modifiers": [
+      {
+       "name": "Extra cheese",
+       "quantity": 2,
+       "priceAtOrder": 50
+      },
+      {
+       "name": "Egg",
+       "quantity": 1,
+       "priceAtOrder": 0
+      }
+     ]
+    },
+    {
+     "menuItemName": "Soup",
+     "quantity": 1,
+     "unitPrice": 450.5,
+     "lineTotal": 0,
+     "isVoided": true,
+     "modifiers": []
+    }
+   ],
+   "subtotal": 2700,
+   "discountAmount": 270,
+   "taxRate": 15,
+   "taxAmount": 364.5,
+   "reservationFee": 500,
+   "grandTotal": 1234567.5,
+   "orderFullyPaid": true,
+   "paymentAmount": 1234567.5,
+   "remainingBalance": 0,
+   "refunds": [],
+   "totalRefunded": 0,
+   "netPaid": 1234567.5
+  },
+  "expected": "G0AbYQEbRQEdIRFDYWZlIExhbmthCh0hAFJFQ0VJUFQKG0UALS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tChthAEludm9pY2UgTm8gICAgICAgICAgICAgICAgICAgICAgIElOVi0yMDI2LTAwMDEyMwpPcmRlciBObyAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAjMjMKRGF0ZSAgICAgICAgICAgICAgICAgICAgICAgICAgIDEwLzEyLzIwMjYsIDE0OjM1Ck9yZGVyIFR5cGUgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgRElORS1JTgpUYWJsZSAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgVDQKUGF5bWVudCAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICBDYXNoCi0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLQobRQFDaGlja2VuIEtvdHR1ChtFADIgeCAxLDI1MC4wMCAgICAgICAgICAgICAgICAgICAgICAgICAgICAyLDcwMC4wMAogICsgRXh0cmEgY2hlZXNlIHgyCiAgKyBFZ2cKChtFAVNvdXAKG0UAMSB4IDQ1MC41MCAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAwLjAwCiAgKiogVk9JREVEICoqCgotLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0KU3VidG90YWwgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIDIsNzAwLjAwCkRpc2NvdW50ICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgLTI3MC4wMApUYXggKDE1JSkgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAzNjQuNTAKUmVzZXJ2YXRpb24gRmVlICAgICAgICAgICAgICAgICAgICAgICAgICAgNTAwLjAwCj09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PQobRQEdIREbYQFUT1RBTApMS1IgMSwyMzQsNTY3LjUwCh0hABtFAAobYQFUaGFuayB5b3UhClBsZWFzZSB2aXNpdCB1cyBhZ2Fpbi4KCklOVi0yMDI2LTAwMDEyMwoKCgodVgA="
+ },
+ {
+  "name": "receipt partial with refunds Thermal80mm",
+  "kind": "receipt",
+  "format": "Thermal80mm",
+  "input": {
+   "invoiceNumber": "",
+   "dailyOrderNumber": 23,
+   "restaurantName": "",
+   "issuedAt": "2026-12-10T09:05:00Z",
+   "orderType": "Takeaway",
+   "tableNumber": null,
+   "paymentMethod": "Card",
+   "lineItems": [
+    {
+     "menuItemName": "Chicken Kottu",
+     "quantity": 2,
+     "unitPrice": 1250,
+     "lineTotal": 2700,
+     "isVoided": false,
+     "modifiers": [
+      {
+       "name": "Extra cheese",
+       "quantity": 2,
+       "priceAtOrder": 50
+      },
+      {
+       "name": "Egg",
+       "quantity": 1,
+       "priceAtOrder": 0
+      }
+     ]
+    },
+    {
+     "menuItemName": "Soup",
+     "quantity": 1,
+     "unitPrice": 450.5,
+     "lineTotal": 0,
+     "isVoided": true,
+     "modifiers": []
+    }
+   ],
+   "subtotal": 2700,
+   "discountAmount": 0,
+   "taxRate": 8.25,
+   "taxAmount": 364.5,
+   "reservationFee": 0,
+   "grandTotal": 3000,
+   "orderFullyPaid": false,
+   "paymentAmount": 1000,
+   "remainingBalance": 2000,
+   "refunds": [
+    {
+     "amount": 100,
+     "reason": "Wrong drink served to the guest at the counter by mistake"
+    },
+    {
+     "amount": 5.5,
+     "reason": null
+    }
+   ],
+   "totalRefunded": 105.5,
+   "netPaid": 894.5
+  },
+  "expected": "G0AbYQEbRQEdIRFSRVNUQVVSQU5UCh0hAFJFQ0VJUFQKG0UALS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tChthAEludm9pY2UgTm8gICAgICAgICAgICAgICAgICAgICAgICAgICAgIE9yZGVyICMyMwpPcmRlciBObyAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAjMjMKRGF0ZSAgICAgICAgICAgICAgICAgICAgICAgICAgIDEwLzEyLzIwMjYsIDE0OjM1Ck9yZGVyIFR5cGUgICAgICAgICAgICAgICAgICAgICAgICAgICAgICBUQUtFQVdBWQpQYXltZW50ICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIENhcmQKLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tChtFAUNoaWNrZW4gS290dHUKG0UAMiB4IDEsMjUwLjAwICAgICAgICAgICAgICAgICAgICAgICAgICAgIDIsNzAwLjAwCiAgKyBFeHRyYSBjaGVlc2UgeDIKICArIEVnZwoKG0UBU291cAobRQAxIHggNDUwLjUwICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIDAuMDAKICAqKiBWT0lERUQgKioKCi0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLQpTdWJ0b3RhbCAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgMiw3MDAuMDAKVGF4ICg4LjI1JSkgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgMzY0LjUwCj09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PQobRQEdIREbYQFUT1RBTApMS1IgMywwMDAuMDAKHSEAG0UAG2EALS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tChtFAVBhaWQgdGhpcyBwYXltZW50ICAgICAgICAgICAgICAgICAgICAgICAxLDAwMC4wMApSZW1haW5pbmcgYmFsYW5jZSAgICAgICAgICAgICAgICAgICAgICAgMiwwMDAuMDAKG0UAG2EALS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tChtFAVJFRlVORFMKG0UAUmVmdW5kICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAtMTAwLjAwClJlYXNvbjogV3JvbmcgZHJpbmsgc2VydmVkIHRvIHRoZSBndWVzdCBhdCB0aGUKY291bnRlciBieSBtaXN0YWtlClJlZnVuZCAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAtNS41MApUb3RhbCBSZWZ1bmRlZCAgICAgICAgICAgICAgICAgICAgICAgICAgIC0xMDUuNTAKTmV0IFBhaWQgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgODk0LjUwCgobYQFUaGFuayB5b3UhClBsZWFzZSB2aXNpdCB1cyBhZ2Fpbi4KCk9yZGVyICMyMwoKCgodVgA="
+ },
+ {
+  "name": "receipt cash Thermal80mm",
+  "kind": "receipt",
+  "format": "Thermal80mm",
+  "input": {
+   "invoiceNumber": "INV-2026-000123",
+   "dailyOrderNumber": 23,
+   "restaurantName": "Café Lanka",
+   "issuedAt": "2026-12-10T09:05:00Z",
+   "orderType": "DineIn",
+   "tableNumber": "T4",
+   "paymentMethod": "Cash",
+   "lineItems": [
+    {
+     "menuItemName": "Chicken Kottu",
+     "quantity": 2,
+     "unitPrice": 1250,
+     "lineTotal": 2700,
+     "isVoided": false,
+     "modifiers": [
+      {
+       "name": "Extra cheese",
+       "quantity": 2,
+       "priceAtOrder": 50
+      },
+      {
+       "name": "Egg",
+       "quantity": 1,
+       "priceAtOrder": 0
+      }
+     ]
+    },
+    {
+     "menuItemName": "Soup",
+     "quantity": 1,
+     "unitPrice": 450.5,
+     "lineTotal": 0,
+     "isVoided": true,
+     "modifiers": []
+    }
+   ],
+   "subtotal": 2700,
+   "discountAmount": 270,
+   "taxRate": 15,
+   "taxAmount": 364.5,
+   "reservationFee": 500,
+   "grandTotal": 800,
+   "orderFullyPaid": true,
+   "paymentAmount": 800,
+   "remainingBalance": 0,
+   "refunds": [],
+   "totalRefunded": 0,
+   "netPaid": 800,
+   "splitPaymentCount": 1,
+   "cashReceived": 1000,
+   "changeDue": 200
+  },
+  "expected": "G0AbYQEbRQEdIRFDYWZlIExhbmthCh0hAFJFQ0VJUFQKG0UALS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tChthAEludm9pY2UgTm8gICAgICAgICAgICAgICAgICAgICAgIElOVi0yMDI2LTAwMDEyMwpPcmRlciBObyAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAjMjMKRGF0ZSAgICAgICAgICAgICAgICAgICAgICAgICAgIDEwLzEyLzIwMjYsIDE0OjM1Ck9yZGVyIFR5cGUgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgRElORS1JTgpUYWJsZSAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgVDQKUGF5bWVudCAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICBDYXNoCi0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLQobRQFDaGlja2VuIEtvdHR1ChtFADIgeCAxLDI1MC4wMCAgICAgICAgICAgICAgICAgICAgICAgICAgICAyLDcwMC4wMAogICsgRXh0cmEgY2hlZXNlIHgyCiAgKyBFZ2cKChtFAVNvdXAKG0UAMSB4IDQ1MC41MCAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAwLjAwCiAgKiogVk9JREVEICoqCgotLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0KU3VidG90YWwgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIDIsNzAwLjAwCkRpc2NvdW50ICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgLTI3MC4wMApUYXggKDE1JSkgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAzNjQuNTAKUmVzZXJ2YXRpb24gRmVlICAgICAgICAgICAgICAgICAgICAgICAgICAgNTAwLjAwCj09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PQobRQEdIREbYQFUT1RBTApMS1IgODAwLjAwCh0hABtFABthAC0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLQobRQFDYXNoIHJlY2VpdmVkICAgICAgICAgICAgICAgICAgICAgICAgICAgMSwwMDAuMDAKQ2hhbmdlICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgMjAwLjAwChtFAAobYQFUaGFuayB5b3UhClBsZWFzZSB2aXNpdCB1cyBhZ2Fpbi4KCklOVi0yMDI2LTAwMDEyMwoKCgodVgA="
+ },
+ {
+  "name": "receipt cash part payment Thermal80mm",
+  "kind": "receipt",
+  "format": "Thermal80mm",
+  "input": {
+   "invoiceNumber": "",
+   "dailyOrderNumber": 23,
+   "restaurantName": "",
+   "issuedAt": "2026-12-10T09:05:00Z",
+   "orderType": "Takeaway",
+   "tableNumber": null,
+   "paymentMethod": "Cash",
+   "lineItems": [
+    {
+     "menuItemName": "Chicken Kottu",
+     "quantity": 2,
+     "unitPrice": 1250,
+     "lineTotal": 2700,
+     "isVoided": false,
+     "modifiers": [
+      {
+       "name": "Extra cheese",
+       "quantity": 2,
+       "priceAtOrder": 50
+      },
+      {
+       "name": "Egg",
+       "quantity": 1,
+       "priceAtOrder": 0
+      }
+     ]
+    },
+    {
+     "menuItemName": "Soup",
+     "quantity": 1,
+     "unitPrice": 450.5,
+     "lineTotal": 0,
+     "isVoided": true,
+     "modifiers": []
+    }
+   ],
+   "subtotal": 2700,
+   "discountAmount": 0,
+   "taxRate": 8.25,
+   "taxAmount": 364.5,
+   "reservationFee": 0,
+   "grandTotal": 3000,
+   "orderFullyPaid": false,
+   "paymentAmount": 1000,
+   "remainingBalance": 2000,
+   "refunds": [],
+   "totalRefunded": 0,
+   "netPaid": 1000,
+   "splitPaymentCount": 1,
+   "cashReceived": 5000,
+   "changeDue": 4000
+  },
+  "expected": "G0AbYQEbRQEdIRFSRVNUQVVSQU5UCh0hAFJFQ0VJUFQKG0UALS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tChthAEludm9pY2UgTm8gICAgICAgICAgICAgICAgICAgICAgICAgICAgIE9yZGVyICMyMwpPcmRlciBObyAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAjMjMKRGF0ZSAgICAgICAgICAgICAgICAgICAgICAgICAgIDEwLzEyLzIwMjYsIDE0OjM1Ck9yZGVyIFR5cGUgICAgICAgICAgICAgICAgICAgICAgICAgICAgICBUQUtFQVdBWQpQYXltZW50ICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIENhc2gKLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tChtFAUNoaWNrZW4gS290dHUKG0UAMiB4IDEsMjUwLjAwICAgICAgICAgICAgICAgICAgICAgICAgICAgIDIsNzAwLjAwCiAgKyBFeHRyYSBjaGVlc2UgeDIKICArIEVnZwoKG0UBU291cAobRQAxIHggNDUwLjUwICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIDAuMDAKICAqKiBWT0lERUQgKioKCi0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLQpTdWJ0b3RhbCAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgMiw3MDAuMDAKVGF4ICg4LjI1JSkgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgMzY0LjUwCj09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PQobRQEdIREbYQFUT1RBTApMS1IgMywwMDAuMDAKHSEAG0UAG2EALS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tChtFAVBhaWQgdGhpcyBwYXltZW50ICAgICAgICAgICAgICAgICAgICAgICAxLDAwMC4wMApSZW1haW5pbmcgYmFsYW5jZSAgICAgICAgICAgICAgICAgICAgICAgMiwwMDAuMDAKG0UAG2EALS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tChtFAUNhc2ggcmVjZWl2ZWQgICAgICAgICAgICAgICAgICAgICAgICAgICA1LDAwMC4wMApDaGFuZ2UgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgNCwwMDAuMDAKG0UAChthAVRoYW5rIHlvdSEKUGxlYXNlIHZpc2l0IHVzIGFnYWluLgoKT3JkZXIgIzIzCgoKCh1WAA=="
+ },
+ {
+  "name": "receipt cash final split Thermal80mm",
+  "kind": "receipt",
+  "format": "Thermal80mm",
+  "input": {
+   "invoiceNumber": "INV-2026-000123",
+   "dailyOrderNumber": 23,
+   "restaurantName": "Café Lanka",
+   "issuedAt": "2026-12-10T09:05:00Z",
+   "orderType": "DineIn",
+   "tableNumber": "T4",
+   "paymentMethod": "Cash",
+   "lineItems": [
+    {
+     "menuItemName": "Chicken Kottu",
+     "quantity": 2,
+     "unitPrice": 1250,
+     "lineTotal": 2700,
+     "isVoided": false,
+     "modifiers": [
+      {
+       "name": "Extra cheese",
+       "quantity": 2,
+       "priceAtOrder": 50
+      },
+      {
+       "name": "Egg",
+       "quantity": 1,
+       "priceAtOrder": 0
+      }
+     ]
+    },
+    {
+     "menuItemName": "Soup",
+     "quantity": 1,
+     "unitPrice": 450.5,
+     "lineTotal": 0,
+     "isVoided": true,
+     "modifiers": []
+    }
+   ],
+   "subtotal": 2700,
+   "discountAmount": 270,
+   "taxRate": 15,
+   "taxAmount": 364.5,
+   "reservationFee": 500,
+   "grandTotal": 800,
+   "orderFullyPaid": true,
+   "paymentAmount": 500,
+   "remainingBalance": 0,
+   "refunds": [],
+   "totalRefunded": 0,
+   "netPaid": 500,
+   "splitPaymentCount": 2,
+   "cashReceived": 500,
+   "changeDue": 0
+  },
+  "expected": "G0AbYQEbRQEdIRFDYWZlIExhbmthCh0hAFJFQ0VJUFQKG0UALS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tChthAEludm9pY2UgTm8gICAgICAgICAgICAgICAgICAgICAgIElOVi0yMDI2LTAwMDEyMwpPcmRlciBObyAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAjMjMKRGF0ZSAgICAgICAgICAgICAgICAgICAgICAgICAgIDEwLzEyLzIwMjYsIDE0OjM1Ck9yZGVyIFR5cGUgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgRElORS1JTgpUYWJsZSAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgVDQKUGF5bWVudCAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICBDYXNoCi0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLQobRQFDaGlja2VuIEtvdHR1ChtFADIgeCAxLDI1MC4wMCAgICAgICAgICAgICAgICAgICAgICAgICAgICAyLDcwMC4wMAogICsgRXh0cmEgY2hlZXNlIHgyCiAgKyBFZ2cKChtFAVNvdXAKG0UAMSB4IDQ1MC41MCAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAwLjAwCiAgKiogVk9JREVEICoqCgotLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0KU3VidG90YWwgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIDIsNzAwLjAwCkRpc2NvdW50ICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgLTI3MC4wMApUYXggKDE1JSkgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAzNjQuNTAKUmVzZXJ2YXRpb24gRmVlICAgICAgICAgICAgICAgICAgICAgICAgICAgNTAwLjAwCj09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PQobRQEdIREbYQFUT1RBTApMS1IgODAwLjAwCh0hABtFABthAC0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLQpQYWlkIHRoaXMgcGF5bWVudCAgICAgICAgICAgICAgICAgICAgICAgICA1MDAuMDAKG0UBQ2FzaCByZWNlaXZlZCAgICAgICAgICAgICAgICAgICAgICAgICAgICAgNTAwLjAwCkNoYW5nZSAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgMC4wMAobRQAKG2EBVGhhbmsgeW91IQpQbGVhc2UgdmlzaXQgdXMgYWdhaW4uCgpJTlYtMjAyNi0wMDAxMjMKCgoKHVYA"
+ },
+ {
+  "name": "void dine-in Thermal80mm",
+  "kind": "void",
+  "format": "Thermal80mm",
+  "restaurantName": "Café Lanka",
+  "input": {
+   "kotid": 41,
+   "dailyKOTNumber": 7,
+   "dailyOrderNumber": 23,
+   "station": "Kitchen",
+   "orderType": "DineIn",
+   "tableNumber": "T4",
+   "sentAt": "2026-12-10T08:35:00Z",
+   "status": "New",
+   "items": [
+    {
+     "menuItemName": "Chicken Kottu",
+     "quantity": 2,
+     "modifiers": [
+      "Extra cheese",
+      "No ice and no straw",
+      "No onion please and also a very long modifier name that wraps"
+     ],
+     "specialInstructions": "Less spicy – guest is “allergic” to chilli’s seeds ",
+     "isVoided": true,
+     "orderItemID": 7,
+     "voidedAt": "2026-12-10T08:50:00Z"
+    }
+   ]
+  },
+  "expected": "G0AbYQEbRQFDYWZlIExhbmthCioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKgodIRFWT0lECh0hAERPIE5PVCBQUkVQQVJFCioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKgodIRFPcmRlciBObzogIzAwMjMKHSEAG0UAG2EAS09UIE5vICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAjMDA3ClN0YXRpb24gICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgS0lUQ0hFTgpPcmRlciBUeXBlICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIERJTkUtSU4KVGFibGUgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIFQ0ClZvaWQgVGltZSAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAxNDoyMAotLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0KG0UBQ2hpY2tlbiBLb3R0dQogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgeDIKICAgICsgRXh0cmEgY2hlZXNlCiAgICArIE5vIGljZSBhbmQgbm8gc3RyYXcKICAgICsgTm8gb25pb24gcGxlYXNlIGFuZCBhbHNvIGEgdmVyeSBsb25nCiAgICBtb2RpZmllciBuYW1lIHRoYXQgd3JhcHMKG0UALS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tChthARtFAVZPSUQgLSBLT1QgIzAwNwobRQAKCgodVgA="
+ },
+ {
+  "name": "void takeaway Thermal80mm",
+  "kind": "void",
+  "format": "Thermal80mm",
+  "restaurantName": "Café Lanka",
+  "input": {
+   "kotid": 41,
+   "dailyKOTNumber": 7,
+   "dailyOrderNumber": 23,
+   "station": "Bar",
+   "orderType": "Takeaway",
+   "tableNumber": null,
+   "sentAt": "2026-12-09T18:35:00Z",
+   "status": "New",
+   "items": [
+    {
+     "menuItemName": "A dish with a name far too long to fit on the narrow paper roll at all",
+     "quantity": 11,
+     "modifiers": [],
+     "specialInstructions": "line one\nline two",
+     "isVoided": true,
+     "orderItemID": 8,
+     "voidedAt": "2026-12-10T08:50:00Z"
+    }
+   ]
+  },
+  "expected": "G0AbYQEbRQFDYWZlIExhbmthCioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKgodIRFWT0lECh0hAERPIE5PVCBQUkVQQVJFCioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKgodIRFPcmRlciBObzogIzAwMjMKHSEAG0UAG2EAS09UIE5vICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAjMDA3ClN0YXRpb24gICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIEJBUgpPcmRlciBUeXBlICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgVEFLRUFXQVkKVm9pZCBUaW1lICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIDE0OjIwCi0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLQobRQFBIGRpc2ggd2l0aCBhIG5hbWUgZmFyIHRvbyBsb25nIHRvIGZpdCBvbiB0aGUKbmFycm93IHBhcGVyIHJvbGwgYXQgYWxsCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIHgxMQobRQAtLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0KG2EBG0UBVk9JRCAtIEtPVCAjMDA3ChtFAAoKCh1WAA=="
+ },
+ {
+  "name": "test page Thermal80mm",
+  "kind": "test",
+  "format": "Thermal80mm",
+  "input": null,
+  "expected": "G0AbYQEbRQEdIRFSTVMgVEVTVCBQUklOVAodIQAbRQAtLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0KS0lUQ0hFTiBQUklOVEVSClhQLTgwClRoZXJtYWw4MG1tICg0OCBjaGFycykKLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tChthAExlZnQgYWxpZ25lZCB0ZXh0Ck1vbmV5IHNhbXBsZSAgICAgICAgICAgICAgICAgICAgICAgICAgICAxLDIzNC41MAobYQFDZW50ZXIgYWxpZ25lZCB0ZXh0ChthAlJpZ2h0IGFsaWduZWQgdGV4dAobYQEtLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0KCgodVgA="
+ },
+ {
+  "name": "kot dine-in Thermal58mm",
+  "kind": "kot",
+  "format": "Thermal58mm",
+  "restaurantName": "Café Lanka",
+  "isReprint": false,
+  "input": {
+   "kotid": 41,
+   "dailyKOTNumber": 7,
+   "dailyOrderNumber": 23,
+   "station": "Kitchen",
+   "orderType": "DineIn",
+   "tableNumber": "T4",
+   "sentAt": "2026-12-10T08:35:00Z",
+   "status": "New",
+   "items": [
+    {
+     "menuItemName": "Chicken Kottu",
+     "quantity": 2,
+     "modifiers": [
+      "Extra cheese",
+      "No ice and no straw",
+      "No onion please and also a very long modifier name that wraps"
+     ],
+     "specialInstructions": "Less spicy – guest is “allergic” to chilli’s seeds ",
+     "isVoided": false
+    },
+    {
+     "menuItemName": "Crème brûlée කො",
+     "quantity": 1,
+     "modifiers": [],
+     "specialInstructions": null,
+     "isVoided": true
+    },
+    {
+     "menuItemName": "A dish with a name far too long to fit on the narrow paper roll at all",
+     "quantity": 11,
+     "modifiers": [],
+     "specialInstructions": "line one\nline two",
+     "isVoided": false
+    }
+   ]
+  },
+  "expected": "G0AbYQEbRQEdIRFDYWZlIExhbmthCh0hAEtJVENIRU4gVElDS0VUChtFAC0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tChtFAR0hEUtPVCBObzogIzAwNwpPcmRlciBObzogIzAwMjMKHSEAG0UAPT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT0KG0UBU1RBVElPTjogS0lUQ0hFTgobRQA9PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PQobYQBPcmRlciBUeXBlICAgICAgICAgICAgICAgRElORS1JTgpUYWJsZSAgICAgICAgICAgICAgICAgICAgICAgICBUNApTZW50IFRpbWUgICAgICAgICAgICAgICAgICAxNDowNQotLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLQobRQExLiBDaGlja2VuIEtvdHR1CiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIHgyCiAgICArIEV4dHJhIGNoZWVzZQogICAgKyBObyBpY2UgYW5kIG5vIHN0cmF3CiAgICArIE5vIG9uaW9uIHBsZWFzZSBhbmQgYWxzbyBhCiAgICB2ZXJ5IGxvbmcgbW9kaWZpZXIgbmFtZSB0aGF0CiAgICB3cmFwcwogICAgTk9URToKICAgIExlc3Mgc3BpY3kgLSBndWVzdCBpcwogICAgImFsbGVyZ2ljIiB0byBjaGlsbGkncyBzZWVkcwoKVk9JRCAyLiBDcmVtZSBicnVsZWUgPz8/CiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIHgxCiAgICAqKiBWT0lERUQgKioKCjMuIEEgZGlzaCB3aXRoIGEgbmFtZSBmYXIgdG9vIGxvbmcgdG8gZml0IG9uIHRoZSBuYXJyb3cgcGFwZXIgcm9sbCBhdCBhbGwKICAgICAgICAgICAgICAgICAgICAgICAgICAgICB4MTEKICAgIE5PVEU6CiAgICBsaW5lIG9uZSBsaW5lIHR3bwoKG0UALS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0KG2EBS09UICMwMDcgfCBPUkRFUiAjMDAyMwpTVEFUSU9OOiBLSVRDSEVOCgoKCh1WAA=="
+ },
+ {
+  "name": "cancel dine-in Thermal58mm",
+  "kind": "cancel",
+  "format": "Thermal58mm",
+  "restaurantName": "Café Lanka",
+  "input": {
+   "kotid": 41,
+   "dailyKOTNumber": 7,
+   "dailyOrderNumber": 23,
+   "station": "Kitchen",
+   "orderType": "DineIn",
+   "tableNumber": "T4",
+   "sentAt": "2026-12-10T08:35:00Z",
+   "status": "New",
+   "items": [
+    {
+     "menuItemName": "Chicken Kottu",
+     "quantity": 2,
+     "modifiers": [
+      "Extra cheese",
+      "No ice and no straw",
+      "No onion please and also a very long modifier name that wraps"
+     ],
+     "specialInstructions": "Less spicy – guest is “allergic” to chilli’s seeds ",
+     "isVoided": false
+    },
+    {
+     "menuItemName": "Crème brûlée කො",
+     "quantity": 1,
+     "modifiers": [],
+     "specialInstructions": null,
+     "isVoided": true
+    },
+    {
+     "menuItemName": "A dish with a name far too long to fit on the narrow paper roll at all",
+     "quantity": 11,
+     "modifiers": [],
+     "specialInstructions": "line one\nline two",
+     "isVoided": false
+    }
+   ]
+  },
+  "expected": "G0AbYQEbRQFDYWZlIExhbmthCioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqCh0hEUNBTkNFTExFRAodIQBETyBOT1QgUFJFUEFSRQoqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKgodIRFLT1QgTm86ICMwMDcKT3JkZXIgTm86ICMwMDIzCh0hABtFABthAFN0YXRpb24gICAgICAgICAgICAgICAgICBLSVRDSEVOCk9yZGVyIFR5cGUgICAgICAgICAgICAgICBESU5FLUlOClRhYmxlICAgICAgICAgICAgICAgICAgICAgICAgIFQ0ClNlbnQgVGltZSAgICAgICAgICAgICAgICAgIDE0OjA1Ci0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tCkNoaWNrZW4gS290dHUgICAgICAgICAgICAgICAgIHgyCkNyZW1lIGJydWxlZSA/Pz8gICAgICAgICAgICAgIHgxCkEgZGlzaCB3aXRoIGEgbmFtZSBmYXIgdG9vIGwgeDExCi0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tChthARtFAUNBTkNFTExFRCBLT1QgIzAwNwobRQAKCgodVgA="
+ },
+ {
+  "name": "kot takeaway reprint Thermal58mm",
+  "kind": "kot",
+  "format": "Thermal58mm",
+  "restaurantName": "",
+  "isReprint": true,
+  "input": {
+   "kotid": 41,
+   "dailyKOTNumber": 7,
+   "dailyOrderNumber": 23,
+   "station": "Bar",
+   "orderType": "Takeaway",
+   "tableNumber": null,
+   "sentAt": "2026-12-09T18:35:00Z",
+   "status": "New",
+   "items": [
+    {
+     "menuItemName": "Lime Juice",
+     "quantity": 3,
+     "modifiers": [],
+     "specialInstructions": "",
+     "isVoided": false
+    }
+   ]
+  },
+  "expected": "G0AbYQEbRQEdIRFSRVNUQVVSQU5UCh0hAEtJVENIRU4gVElDS0VUCioqIFJFUFJJTlQgKioKG0UALS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0KG0UBHSERS09UIE5vOiAjMDA3Ck9yZGVyIE5vOiAjMDAyMwodIQAbRQA9PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PQobRQFTVEFUSU9OOiBCQVIKG0UAPT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT0KG2EAT3JkZXIgVHlwZSAgICAgICAgICAgICAgVEFLRUFXQVkKU2VudCBUaW1lICAgICAgICAgICAgICAgICAgMDA6MDUKLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0KG0UBMS4gTGltZSBKdWljZQogICAgICAgICAgICAgICAgICAgICAgICAgICAgICB4MwoKG0UALS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0KG2EBS09UICMwMDcgfCBPUkRFUiAjMDAyMwpTVEFUSU9OOiBCQVIKCgoKHVYA"
+ },
+ {
+  "name": "cancel takeaway reprint Thermal58mm",
+  "kind": "cancel",
+  "format": "Thermal58mm",
+  "restaurantName": "",
+  "input": {
+   "kotid": 41,
+   "dailyKOTNumber": 7,
+   "dailyOrderNumber": 23,
+   "station": "Bar",
+   "orderType": "Takeaway",
+   "tableNumber": null,
+   "sentAt": "2026-12-09T18:35:00Z",
+   "status": "New",
+   "items": [
+    {
+     "menuItemName": "Lime Juice",
+     "quantity": 3,
+     "modifiers": [],
+     "specialInstructions": "",
+     "isVoided": false
+    }
+   ]
+  },
+  "expected": "G0AbYQEbRQFSRVNUQVVSQU5UCioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqCh0hEUNBTkNFTExFRAodIQBETyBOT1QgUFJFUEFSRQoqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKgodIRFLT1QgTm86ICMwMDcKT3JkZXIgTm86ICMwMDIzCh0hABtFABthAFN0YXRpb24gICAgICAgICAgICAgICAgICAgICAgQkFSCk9yZGVyIFR5cGUgICAgICAgICAgICAgIFRBS0VBV0FZClNlbnQgVGltZSAgICAgICAgICAgICAgICAgIDAwOjA1Ci0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tCkxpbWUgSnVpY2UgICAgICAgICAgICAgICAgICAgIHgzCi0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tChthARtFAUNBTkNFTExFRCBLT1QgIzAwNwobRQAKCgodVgA="
+ },
+ {
+  "name": "receipt full Thermal58mm",
+  "kind": "receipt",
+  "format": "Thermal58mm",
+  "input": {
+   "invoiceNumber": "INV-2026-000123",
+   "dailyOrderNumber": 23,
+   "restaurantName": "Café Lanka",
+   "issuedAt": "2026-12-10T09:05:00Z",
+   "orderType": "DineIn",
+   "tableNumber": "T4",
+   "paymentMethod": "Cash",
+   "lineItems": [
+    {
+     "menuItemName": "Chicken Kottu",
+     "quantity": 2,
+     "unitPrice": 1250,
+     "lineTotal": 2700,
+     "isVoided": false,
+     "modifiers": [
+      {
+       "name": "Extra cheese",
+       "quantity": 2,
+       "priceAtOrder": 50
+      },
+      {
+       "name": "Egg",
+       "quantity": 1,
+       "priceAtOrder": 0
+      }
+     ]
+    },
+    {
+     "menuItemName": "Soup",
+     "quantity": 1,
+     "unitPrice": 450.5,
+     "lineTotal": 0,
+     "isVoided": true,
+     "modifiers": []
+    }
+   ],
+   "subtotal": 2700,
+   "discountAmount": 270,
+   "taxRate": 15,
+   "taxAmount": 364.5,
+   "reservationFee": 500,
+   "grandTotal": 1234567.5,
+   "orderFullyPaid": true,
+   "paymentAmount": 1234567.5,
+   "remainingBalance": 0,
+   "refunds": [],
+   "totalRefunded": 0,
+   "netPaid": 1234567.5
+  },
+  "expected": "G0AbYQEbRQEdIRFDYWZlIExhbmthCh0hAFJFQ0VJUFQKG0UALS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0KG2EASW52b2ljZSBObyAgICAgICBJTlYtMjAyNi0wMDAxMjMKT3JkZXIgTm8gICAgICAgICAgICAgICAgICAgICAjMjMKRGF0ZSAgICAgICAgICAgMTAvMTIvMjAyNiwgMTQ6MzUKT3JkZXIgVHlwZSAgICAgICAgICAgICAgIERJTkUtSU4KVGFibGUgICAgICAgICAgICAgICAgICAgICAgICAgVDQKUGF5bWVudCAgICAgICAgICAgICAgICAgICAgIENhc2gKLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0KG0UBQ2hpY2tlbiBLb3R0dQobRQAyIHggMSwyNTAuMDAgICAgICAgICAgICAyLDcwMC4wMAogICsgRXh0cmEgY2hlZXNlIHgyCiAgKyBFZ2cKChtFAVNvdXAKG0UAMSB4IDQ1MC41MCAgICAgICAgICAgICAgICAgIDAuMDAKICAqKiBWT0lERUQgKioKCi0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tClN1YnRvdGFsICAgICAgICAgICAgICAgIDIsNzAwLjAwCkRpc2NvdW50ICAgICAgICAgICAgICAgICAtMjcwLjAwClRheCAoMTUlKSAgICAgICAgICAgICAgICAgMzY0LjUwClJlc2VydmF0aW9uIEZlZSAgICAgICAgICAgNTAwLjAwCj09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09ChtFAR0hERthAVRPVEFMCkxLUiAxLDIzNCw1NjcuNTAKHSEAG0UAChthAVRoYW5rIHlvdSEKUGxlYXNlIHZpc2l0IHVzIGFnYWluLgoKSU5WLTIwMjYtMDAwMTIzCgoKCh1WAA=="
+ },
+ {
+  "name": "receipt partial with refunds Thermal58mm",
+  "kind": "receipt",
+  "format": "Thermal58mm",
+  "input": {
+   "invoiceNumber": "",
+   "dailyOrderNumber": 23,
+   "restaurantName": "",
+   "issuedAt": "2026-12-10T09:05:00Z",
+   "orderType": "Takeaway",
+   "tableNumber": null,
+   "paymentMethod": "Card",
+   "lineItems": [
+    {
+     "menuItemName": "Chicken Kottu",
+     "quantity": 2,
+     "unitPrice": 1250,
+     "lineTotal": 2700,
+     "isVoided": false,
+     "modifiers": [
+      {
+       "name": "Extra cheese",
+       "quantity": 2,
+       "priceAtOrder": 50
+      },
+      {
+       "name": "Egg",
+       "quantity": 1,
+       "priceAtOrder": 0
+      }
+     ]
+    },
+    {
+     "menuItemName": "Soup",
+     "quantity": 1,
+     "unitPrice": 450.5,
+     "lineTotal": 0,
+     "isVoided": true,
+     "modifiers": []
+    }
+   ],
+   "subtotal": 2700,
+   "discountAmount": 0,
+   "taxRate": 8.25,
+   "taxAmount": 364.5,
+   "reservationFee": 0,
+   "grandTotal": 3000,
+   "orderFullyPaid": false,
+   "paymentAmount": 1000,
+   "remainingBalance": 2000,
+   "refunds": [
+    {
+     "amount": 100,
+     "reason": "Wrong drink served to the guest at the counter by mistake"
+    },
+    {
+     "amount": 5.5,
+     "reason": null
+    }
+   ],
+   "totalRefunded": 105.5,
+   "netPaid": 894.5
+  },
+  "expected": "G0AbYQEbRQEdIRFSRVNUQVVSQU5UCh0hAFJFQ0VJUFQKG0UALS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0KG2EASW52b2ljZSBObyAgICAgICAgICAgICBPcmRlciAjMjMKT3JkZXIgTm8gICAgICAgICAgICAgICAgICAgICAjMjMKRGF0ZSAgICAgICAgICAgMTAvMTIvMjAyNiwgMTQ6MzUKT3JkZXIgVHlwZSAgICAgICAgICAgICAgVEFLRUFXQVkKUGF5bWVudCAgICAgICAgICAgICAgICAgICAgIENhcmQKLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0KG0UBQ2hpY2tlbiBLb3R0dQobRQAyIHggMSwyNTAuMDAgICAgICAgICAgICAyLDcwMC4wMAogICsgRXh0cmEgY2hlZXNlIHgyCiAgKyBFZ2cKChtFAVNvdXAKG0UAMSB4IDQ1MC41MCAgICAgICAgICAgICAgICAgIDAuMDAKICAqKiBWT0lERUQgKioKCi0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tClN1YnRvdGFsICAgICAgICAgICAgICAgIDIsNzAwLjAwClRheCAoOC4yNSUpICAgICAgICAgICAgICAgMzY0LjUwCj09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09ChtFAR0hERthAVRPVEFMCkxLUiAzLDAwMC4wMAodIQAbRQAbYQAtLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLQobRQFQYWlkIHRoaXMgcGF5bWVudCAgICAgICAxLDAwMC4wMApSZW1haW5pbmcgYmFsYW5jZSAgICAgICAyLDAwMC4wMAobRQAbYQAtLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLQobRQFSRUZVTkRTChtFAFJlZnVuZCAgICAgICAgICAgICAgICAgICAtMTAwLjAwClJlYXNvbjogV3JvbmcgZHJpbmsgc2VydmVkIHRvCnRoZSBndWVzdCBhdCB0aGUgY291bnRlciBieQptaXN0YWtlClJlZnVuZCAgICAgICAgICAgICAgICAgICAgIC01LjUwClRvdGFsIFJlZnVuZGVkICAgICAgICAgICAtMTA1LjUwCk5ldCBQYWlkICAgICAgICAgICAgICAgICAgODk0LjUwCgobYQFUaGFuayB5b3UhClBsZWFzZSB2aXNpdCB1cyBhZ2Fpbi4KCk9yZGVyICMyMwoKCgodVgA="
+ },
+ {
+  "name": "receipt cash Thermal58mm",
+  "kind": "receipt",
+  "format": "Thermal58mm",
+  "input": {
+   "invoiceNumber": "INV-2026-000123",
+   "dailyOrderNumber": 23,
+   "restaurantName": "Café Lanka",
+   "issuedAt": "2026-12-10T09:05:00Z",
+   "orderType": "DineIn",
+   "tableNumber": "T4",
+   "paymentMethod": "Cash",
+   "lineItems": [
+    {
+     "menuItemName": "Chicken Kottu",
+     "quantity": 2,
+     "unitPrice": 1250,
+     "lineTotal": 2700,
+     "isVoided": false,
+     "modifiers": [
+      {
+       "name": "Extra cheese",
+       "quantity": 2,
+       "priceAtOrder": 50
+      },
+      {
+       "name": "Egg",
+       "quantity": 1,
+       "priceAtOrder": 0
+      }
+     ]
+    },
+    {
+     "menuItemName": "Soup",
+     "quantity": 1,
+     "unitPrice": 450.5,
+     "lineTotal": 0,
+     "isVoided": true,
+     "modifiers": []
+    }
+   ],
+   "subtotal": 2700,
+   "discountAmount": 270,
+   "taxRate": 15,
+   "taxAmount": 364.5,
+   "reservationFee": 500,
+   "grandTotal": 800,
+   "orderFullyPaid": true,
+   "paymentAmount": 800,
+   "remainingBalance": 0,
+   "refunds": [],
+   "totalRefunded": 0,
+   "netPaid": 800,
+   "splitPaymentCount": 1,
+   "cashReceived": 1000,
+   "changeDue": 200
+  },
+  "expected": "G0AbYQEbRQEdIRFDYWZlIExhbmthCh0hAFJFQ0VJUFQKG0UALS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0KG2EASW52b2ljZSBObyAgICAgICBJTlYtMjAyNi0wMDAxMjMKT3JkZXIgTm8gICAgICAgICAgICAgICAgICAgICAjMjMKRGF0ZSAgICAgICAgICAgMTAvMTIvMjAyNiwgMTQ6MzUKT3JkZXIgVHlwZSAgICAgICAgICAgICAgIERJTkUtSU4KVGFibGUgICAgICAgICAgICAgICAgICAgICAgICAgVDQKUGF5bWVudCAgICAgICAgICAgICAgICAgICAgIENhc2gKLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0KG0UBQ2hpY2tlbiBLb3R0dQobRQAyIHggMSwyNTAuMDAgICAgICAgICAgICAyLDcwMC4wMAogICsgRXh0cmEgY2hlZXNlIHgyCiAgKyBFZ2cKChtFAVNvdXAKG0UAMSB4IDQ1MC41MCAgICAgICAgICAgICAgICAgIDAuMDAKICAqKiBWT0lERUQgKioKCi0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tClN1YnRvdGFsICAgICAgICAgICAgICAgIDIsNzAwLjAwCkRpc2NvdW50ICAgICAgICAgICAgICAgICAtMjcwLjAwClRheCAoMTUlKSAgICAgICAgICAgICAgICAgMzY0LjUwClJlc2VydmF0aW9uIEZlZSAgICAgICAgICAgNTAwLjAwCj09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09ChtFAR0hERthAVRPVEFMCkxLUiA4MDAuMDAKHSEAG0UAG2EALS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0KG0UBQ2FzaCByZWNlaXZlZCAgICAgICAgICAgMSwwMDAuMDAKQ2hhbmdlICAgICAgICAgICAgICAgICAgICAyMDAuMDAKG0UAChthAVRoYW5rIHlvdSEKUGxlYXNlIHZpc2l0IHVzIGFnYWluLgoKSU5WLTIwMjYtMDAwMTIzCgoKCh1WAA=="
+ },
+ {
+  "name": "receipt cash part payment Thermal58mm",
+  "kind": "receipt",
+  "format": "Thermal58mm",
+  "input": {
+   "invoiceNumber": "",
+   "dailyOrderNumber": 23,
+   "restaurantName": "",
+   "issuedAt": "2026-12-10T09:05:00Z",
+   "orderType": "Takeaway",
+   "tableNumber": null,
+   "paymentMethod": "Cash",
+   "lineItems": [
+    {
+     "menuItemName": "Chicken Kottu",
+     "quantity": 2,
+     "unitPrice": 1250,
+     "lineTotal": 2700,
+     "isVoided": false,
+     "modifiers": [
+      {
+       "name": "Extra cheese",
+       "quantity": 2,
+       "priceAtOrder": 50
+      },
+      {
+       "name": "Egg",
+       "quantity": 1,
+       "priceAtOrder": 0
+      }
+     ]
+    },
+    {
+     "menuItemName": "Soup",
+     "quantity": 1,
+     "unitPrice": 450.5,
+     "lineTotal": 0,
+     "isVoided": true,
+     "modifiers": []
+    }
+   ],
+   "subtotal": 2700,
+   "discountAmount": 0,
+   "taxRate": 8.25,
+   "taxAmount": 364.5,
+   "reservationFee": 0,
+   "grandTotal": 3000,
+   "orderFullyPaid": false,
+   "paymentAmount": 1000,
+   "remainingBalance": 2000,
+   "refunds": [],
+   "totalRefunded": 0,
+   "netPaid": 1000,
+   "splitPaymentCount": 1,
+   "cashReceived": 5000,
+   "changeDue": 4000
+  },
+  "expected": "G0AbYQEbRQEdIRFSRVNUQVVSQU5UCh0hAFJFQ0VJUFQKG0UALS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0KG2EASW52b2ljZSBObyAgICAgICAgICAgICBPcmRlciAjMjMKT3JkZXIgTm8gICAgICAgICAgICAgICAgICAgICAjMjMKRGF0ZSAgICAgICAgICAgMTAvMTIvMjAyNiwgMTQ6MzUKT3JkZXIgVHlwZSAgICAgICAgICAgICAgVEFLRUFXQVkKUGF5bWVudCAgICAgICAgICAgICAgICAgICAgIENhc2gKLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0KG0UBQ2hpY2tlbiBLb3R0dQobRQAyIHggMSwyNTAuMDAgICAgICAgICAgICAyLDcwMC4wMAogICsgRXh0cmEgY2hlZXNlIHgyCiAgKyBFZ2cKChtFAVNvdXAKG0UAMSB4IDQ1MC41MCAgICAgICAgICAgICAgICAgIDAuMDAKICAqKiBWT0lERUQgKioKCi0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tClN1YnRvdGFsICAgICAgICAgICAgICAgIDIsNzAwLjAwClRheCAoOC4yNSUpICAgICAgICAgICAgICAgMzY0LjUwCj09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09ChtFAR0hERthAVRPVEFMCkxLUiAzLDAwMC4wMAodIQAbRQAbYQAtLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLQobRQFQYWlkIHRoaXMgcGF5bWVudCAgICAgICAxLDAwMC4wMApSZW1haW5pbmcgYmFsYW5jZSAgICAgICAyLDAwMC4wMAobRQAbYQAtLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLQobRQFDYXNoIHJlY2VpdmVkICAgICAgICAgICA1LDAwMC4wMApDaGFuZ2UgICAgICAgICAgICAgICAgICA0LDAwMC4wMAobRQAKG2EBVGhhbmsgeW91IQpQbGVhc2UgdmlzaXQgdXMgYWdhaW4uCgpPcmRlciAjMjMKCgoKHVYA"
+ },
+ {
+  "name": "receipt cash final split Thermal58mm",
+  "kind": "receipt",
+  "format": "Thermal58mm",
+  "input": {
+   "invoiceNumber": "INV-2026-000123",
+   "dailyOrderNumber": 23,
+   "restaurantName": "Café Lanka",
+   "issuedAt": "2026-12-10T09:05:00Z",
+   "orderType": "DineIn",
+   "tableNumber": "T4",
+   "paymentMethod": "Cash",
+   "lineItems": [
+    {
+     "menuItemName": "Chicken Kottu",
+     "quantity": 2,
+     "unitPrice": 1250,
+     "lineTotal": 2700,
+     "isVoided": false,
+     "modifiers": [
+      {
+       "name": "Extra cheese",
+       "quantity": 2,
+       "priceAtOrder": 50
+      },
+      {
+       "name": "Egg",
+       "quantity": 1,
+       "priceAtOrder": 0
+      }
+     ]
+    },
+    {
+     "menuItemName": "Soup",
+     "quantity": 1,
+     "unitPrice": 450.5,
+     "lineTotal": 0,
+     "isVoided": true,
+     "modifiers": []
+    }
+   ],
+   "subtotal": 2700,
+   "discountAmount": 270,
+   "taxRate": 15,
+   "taxAmount": 364.5,
+   "reservationFee": 500,
+   "grandTotal": 800,
+   "orderFullyPaid": true,
+   "paymentAmount": 500,
+   "remainingBalance": 0,
+   "refunds": [],
+   "totalRefunded": 0,
+   "netPaid": 500,
+   "splitPaymentCount": 2,
+   "cashReceived": 500,
+   "changeDue": 0
+  },
+  "expected": "G0AbYQEbRQEdIRFDYWZlIExhbmthCh0hAFJFQ0VJUFQKG0UALS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0KG2EASW52b2ljZSBObyAgICAgICBJTlYtMjAyNi0wMDAxMjMKT3JkZXIgTm8gICAgICAgICAgICAgICAgICAgICAjMjMKRGF0ZSAgICAgICAgICAgMTAvMTIvMjAyNiwgMTQ6MzUKT3JkZXIgVHlwZSAgICAgICAgICAgICAgIERJTkUtSU4KVGFibGUgICAgICAgICAgICAgICAgICAgICAgICAgVDQKUGF5bWVudCAgICAgICAgICAgICAgICAgICAgIENhc2gKLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0KG0UBQ2hpY2tlbiBLb3R0dQobRQAyIHggMSwyNTAuMDAgICAgICAgICAgICAyLDcwMC4wMAogICsgRXh0cmEgY2hlZXNlIHgyCiAgKyBFZ2cKChtFAVNvdXAKG0UAMSB4IDQ1MC41MCAgICAgICAgICAgICAgICAgIDAuMDAKICAqKiBWT0lERUQgKioKCi0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tClN1YnRvdGFsICAgICAgICAgICAgICAgIDIsNzAwLjAwCkRpc2NvdW50ICAgICAgICAgICAgICAgICAtMjcwLjAwClRheCAoMTUlKSAgICAgICAgICAgICAgICAgMzY0LjUwClJlc2VydmF0aW9uIEZlZSAgICAgICAgICAgNTAwLjAwCj09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09ChtFAR0hERthAVRPVEFMCkxLUiA4MDAuMDAKHSEAG0UAG2EALS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0KUGFpZCB0aGlzIHBheW1lbnQgICAgICAgICA1MDAuMDAKG0UBQ2FzaCByZWNlaXZlZCAgICAgICAgICAgICA1MDAuMDAKQ2hhbmdlICAgICAgICAgICAgICAgICAgICAgIDAuMDAKG0UAChthAVRoYW5rIHlvdSEKUGxlYXNlIHZpc2l0IHVzIGFnYWluLgoKSU5WLTIwMjYtMDAwMTIzCgoKCh1WAA=="
+ },
+ {
+  "name": "void dine-in Thermal58mm",
+  "kind": "void",
+  "format": "Thermal58mm",
+  "restaurantName": "Café Lanka",
+  "input": {
+   "kotid": 41,
+   "dailyKOTNumber": 7,
+   "dailyOrderNumber": 23,
+   "station": "Kitchen",
+   "orderType": "DineIn",
+   "tableNumber": "T4",
+   "sentAt": "2026-12-10T08:35:00Z",
+   "status": "New",
+   "items": [
+    {
+     "menuItemName": "Chicken Kottu",
+     "quantity": 2,
+     "modifiers": [
+      "Extra cheese",
+      "No ice and no straw",
+      "No onion please and also a very long modifier name that wraps"
+     ],
+     "specialInstructions": "Less spicy – guest is “allergic” to chilli’s seeds ",
+     "isVoided": true,
+     "orderItemID": 7,
+     "voidedAt": "2026-12-10T08:50:00Z"
+    }
+   ]
+  },
+  "expected": "G0AbYQEbRQFDYWZlIExhbmthCioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqCh0hEVZPSUQKHSEARE8gTk9UIFBSRVBBUkUKKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioKHSERT3JkZXIgTm86ICMwMDIzCh0hABtFABthAEtPVCBObyAgICAgICAgICAgICAgICAgICAgICAjMDA3ClN0YXRpb24gICAgICAgICAgICAgICAgICBLSVRDSEVOCk9yZGVyIFR5cGUgICAgICAgICAgICAgICBESU5FLUlOClRhYmxlICAgICAgICAgICAgICAgICAgICAgICAgIFQ0ClZvaWQgVGltZSAgICAgICAgICAgICAgICAgIDE0OjIwCi0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tChtFAUNoaWNrZW4gS290dHUKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgeDIKICAgICsgRXh0cmEgY2hlZXNlCiAgICArIE5vIGljZSBhbmQgbm8gc3RyYXcKICAgICsgTm8gb25pb24gcGxlYXNlIGFuZCBhbHNvIGEKICAgIHZlcnkgbG9uZyBtb2RpZmllciBuYW1lIHRoYXQKICAgIHdyYXBzChtFAC0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tChthARtFAVZPSUQgLSBLT1QgIzAwNwobRQAKCgodVgA="
+ },
+ {
+  "name": "void takeaway Thermal58mm",
+  "kind": "void",
+  "format": "Thermal58mm",
+  "restaurantName": "Café Lanka",
+  "input": {
+   "kotid": 41,
+   "dailyKOTNumber": 7,
+   "dailyOrderNumber": 23,
+   "station": "Bar",
+   "orderType": "Takeaway",
+   "tableNumber": null,
+   "sentAt": "2026-12-09T18:35:00Z",
+   "status": "New",
+   "items": [
+    {
+     "menuItemName": "A dish with a name far too long to fit on the narrow paper roll at all",
+     "quantity": 11,
+     "modifiers": [],
+     "specialInstructions": "line one\nline two",
+     "isVoided": true,
+     "orderItemID": 8,
+     "voidedAt": "2026-12-10T08:50:00Z"
+    }
+   ]
+  },
+  "expected": "G0AbYQEbRQFDYWZlIExhbmthCioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqCh0hEVZPSUQKHSEARE8gTk9UIFBSRVBBUkUKKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioKHSERT3JkZXIgTm86ICMwMDIzCh0hABtFABthAEtPVCBObyAgICAgICAgICAgICAgICAgICAgICAjMDA3ClN0YXRpb24gICAgICAgICAgICAgICAgICAgICAgQkFSCk9yZGVyIFR5cGUgICAgICAgICAgICAgIFRBS0VBV0FZClZvaWQgVGltZSAgICAgICAgICAgICAgICAgIDE0OjIwCi0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tChtFAUEgZGlzaCB3aXRoIGEgbmFtZSBmYXIgdG9vIGxvbmcKdG8gZml0IG9uIHRoZSBuYXJyb3cgcGFwZXIgcm9sbAphdCBhbGwKICAgICAgICAgICAgICAgICAgICAgICAgICAgICB4MTEKG0UALS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0KG2EBG0UBVk9JRCAtIEtPVCAjMDA3ChtFAAoKCh1WAA=="
+ },
+ {
+  "name": "test page Thermal58mm",
+  "kind": "test",
+  "format": "Thermal58mm",
+  "input": null,
+  "expected": "G0AbYQEbRQEdIRFSTVMgVEVTVCBQUklOVAodIQAbRQAtLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLQpLSVRDSEVOIFBSSU5URVIKWFAtODAKVGhlcm1hbDU4bW0gKDMyIGNoYXJzKQotLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLQobYQBMZWZ0IGFsaWduZWQgdGV4dApNb25leSBzYW1wbGUgICAgICAgICAgICAxLDIzNC41MAobYQFDZW50ZXIgYWxpZ25lZCB0ZXh0ChthAlJpZ2h0IGFsaWduZWQgdGV4dAobYQEtLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLQoKCh1WAA=="
+ }
+]

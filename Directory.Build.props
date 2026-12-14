@@ -1,0 +1,8 @@
+<Project>
+  <!-- The ONE place the backend version is set. It applies to every project in the solution and shows in the
+       file properties of RMS.API.dll (Details tab). Keep it equal to "version" in the frontend package.json,
+       and write it in the release notes and the handover form. -->
+  <PropertyGroup>
+    <Version>1.0.0</Version>
+  </PropertyGroup>
+</Project>
